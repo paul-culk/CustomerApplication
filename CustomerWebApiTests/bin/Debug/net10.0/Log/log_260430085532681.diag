@@ -1,0 +1,41 @@
+2026-04-30T08:55:32.6934671+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Version: 1.9.1+cb5afc3bb9bb01ebd75b57f89e8358b914ee2a49
+2026-04-30T08:55:32.7114232+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Logging mode: asynchronous
+2026-04-30T08:55:32.7126343+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Logging level: Information
+2026-04-30T08:55:32.7126405+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION CreateBuilderAsync entry time: 08:55:32.655
+2026-04-30T08:55:32.7127422+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION PID: 2480
+2026-04-30T08:55:32.7127812+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Runtime information: win-x64 - .NET 10.0.7
+2026-04-30T08:55:32.7128012+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Runtime location: C:\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.7\System.Private.CoreLib.dll
+2026-04-30T08:55:32.7128186+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION IsDynamicCodeSupported: True
+2026-04-30T08:55:32.7129168+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Test module: C:\repos\CustomerWebApiTests\bin\Debug\net10.0\CustomerWebApiTests.dll
+2026-04-30T08:55:32.7131462+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Command line arguments: '--server --diagnostic --diagnostic-verbosity Information --diagnostic-output-directory C:\repos\CustomerWebApiTests\bin\Debug\net10.0\Log --results-directory C:\repos\CustomerWebApi\TestResults --client-port 59957'
+2026-04-30T08:55:32.7141733+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION TESTINGPLATFORM_DEFAULT_HANG_TIMEOUT: ''
+2026-04-30T08:55:32.7458493+00:00 Microsoft.Testing.Platform.Hosts.TestHostBuilder INFORMATION Setting RegisterEnvironmentVariablesConfigurationSource: 'True'
+2026-04-30T08:55:32.7676802+00:00 Microsoft.Testing.Platform.Hosts.TestHostBuilder INFORMATION Setting PlatformExitProcessOnUnhandledException: 'False', config file: False environment variable: 
+2026-04-30T08:55:33.1615047+00:00 Microsoft.Testing.Platform.Requests.TestHostTestFrameworkInvoker INFORMATION Test framework UID: '30ea7c6e-dd24-4152-a360-1387158cd41d' Version: '3.2.2' DisplayName: 'xUnit.net v3 Microsoft.Testing.Platform test framework' Description: 'xUnit.net v3 Microsoft.Testing.Platform test framework'
+2026-04-30T08:55:33.1809175+00:00 xUnit.net INFORMATION xUnit.net v3 In-Process Runner v3.2.2+728c1dce01 (64-bit .NET 10.0.7)
+2026-04-30T08:55:33.2585061+00:00 xUnit.net INFORMATION   Discovering: CustomerWebApiTests
+2026-04-30T08:55:33.3199566+00:00 xUnit.net INFORMATION   Discovered:  CustomerWebApiTests
+2026-04-30T08:55:33.3543669+00:00 xUnit.net INFORMATION   Starting:    CustomerWebApiTests
+2026-04-30T08:55:34.5946055+00:00 xUnit.net ERROR     CustomerWebApi.Tests.CustomerControllerTests.Post_ReturnsConflict_WhenDuplicateId [FAIL]
+2026-04-30T08:55:34.5952008+00:00 xUnit.net INFORMATION       Assert.IsType() Failure: Value is not the exact type
+2026-04-30T08:55:34.5952142+00:00 xUnit.net INFORMATION       Expected: typeof(Microsoft.AspNetCore.Mvc.ConflictObjectResult)
+2026-04-30T08:55:34.5952157+00:00 xUnit.net INFORMATION       Actual:   typeof(System.Func<ActionContext, Task>)
+2026-04-30T08:55:34.5956565+00:00 xUnit.net INFORMATION       Stack Trace:
+2026-04-30T08:55:34.5966406+00:00 xUnit.net INFORMATION         C:\repos\CustomerWebApiTests\ClientWebApiTests.cs(70,0): at CustomerWebApi.Tests.CustomerControllerTests.Post_ReturnsConflict_WhenDuplicateId()
+2026-04-30T08:55:34.5966555+00:00 xUnit.net INFORMATION         --- End of stack trace from previous location ---
+2026-04-30T08:55:34.6075766+00:00 xUnit.net ERROR     CustomerWebApi.Tests.CustomerControllerTests.Post_AddsCustomer_AndReturnsCreated [FAIL]
+2026-04-30T08:55:34.6075937+00:00 xUnit.net INFORMATION       Assert.IsType() Failure: Value is not the exact type
+2026-04-30T08:55:34.6075984+00:00 xUnit.net INFORMATION       Expected: typeof(Microsoft.AspNetCore.Mvc.CreatedAtActionResult)
+2026-04-30T08:55:34.6076071+00:00 xUnit.net INFORMATION       Actual:   typeof(Microsoft.AspNetCore.Mvc.ConflictObjectResult)
+2026-04-30T08:55:34.6076208+00:00 xUnit.net INFORMATION       Stack Trace:
+2026-04-30T08:55:34.6076401+00:00 xUnit.net INFORMATION         C:\repos\CustomerWebApiTests\ClientWebApiTests.cs(46,0): at CustomerWebApi.Tests.CustomerControllerTests.Post_AddsCustomer_AndReturnsCreated()
+2026-04-30T08:55:34.6076420+00:00 xUnit.net INFORMATION         --- End of stack trace from previous location ---
+2026-04-30T08:55:34.6269331+00:00 xUnit.net ERROR     CustomerWebApi.Tests.CustomerControllerTests.Get_ReturnsEmptyList_WhenNoCustomersExist [FAIL]
+2026-04-30T08:55:34.6269606+00:00 xUnit.net INFORMATION       Assert.Empty() Failure: Collection was not empty
+2026-04-30T08:55:34.6269625+00:00 xUnit.net INFORMATION       Collection: [Customer { CreatedAt = 2026-04-30T08:55:34.5449038+00:00, Forename = "John", Id = 1, Surname = "Smith", Title = "Mr" }, Customer { CreatedAt = 2026-04-30T08:55:34.6081801+00:00, Forename = "Jane", Id = 10, Surname = "Doe", Title = "Ms" }, Customer { CreatedAt = 2026-04-30T08:55:34.6131866+00:00, Forename = "Alan", Id = 5, Surname = "Turing", Title = "Dr" }]
+2026-04-30T08:55:34.6269684+00:00 xUnit.net INFORMATION       Stack Trace:
+2026-04-30T08:55:34.6269866+00:00 xUnit.net INFORMATION         C:\repos\CustomerWebApiTests\ClientWebApiTests.cs(27,0): at CustomerWebApi.Tests.CustomerControllerTests.Get_ReturnsEmptyList_WhenNoCustomersExist()
+2026-04-30T08:55:34.6269883+00:00 xUnit.net INFORMATION         --- End of stack trace from previous location ---
+2026-04-30T08:55:34.6428891+00:00 xUnit.net INFORMATION   Finished:    CustomerWebApiTests (ID = 'dc8db23391f0e6c2789ee4b90375b94bcec1000396429aef422cf0366cfb93f1')
+2026-04-30T08:55:34.6493721+00:00 xUnit.net INFORMATION === TEST EXECUTION SUMMARY ===
+2026-04-30T08:55:34.6555443+00:00 xUnit.net INFORMATION    CustomerWebApiTests  Total: 9, Errors: 0, Failed: 3, Skipped: 0, Not Run: 0, Time: 1.295s

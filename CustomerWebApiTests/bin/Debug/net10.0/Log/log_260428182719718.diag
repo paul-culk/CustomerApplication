@@ -1,0 +1,18 @@
+2026-04-28T18:27:19.7355970+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Version: 1.9.1+cb5afc3bb9bb01ebd75b57f89e8358b914ee2a49
+2026-04-28T18:27:19.7495676+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Logging mode: asynchronous
+2026-04-28T18:27:19.7504947+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Logging level: Information
+2026-04-28T18:27:19.7504987+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION CreateBuilderAsync entry time: 18:27:19.691
+2026-04-28T18:27:19.7505791+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION PID: 12832
+2026-04-28T18:27:19.7506149+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Runtime information: win-x64 - .NET 10.0.6
+2026-04-28T18:27:19.7506382+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Runtime location: C:\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.6\System.Private.CoreLib.dll
+2026-04-28T18:27:19.7506565+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION IsDynamicCodeSupported: True
+2026-04-28T18:27:19.7507356+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Test module: C:\repos\CustomerWebApiTests\bin\Debug\net10.0\CustomerWebApiTests.dll
+2026-04-28T18:27:19.7509244+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Command line arguments: '--server --diagnostic --diagnostic-verbosity Information --diagnostic-output-directory C:\repos\CustomerWebApiTests\bin\Debug\net10.0\Log --results-directory C:\repos\CustomerWebApi\TestResults --client-port 60379'
+2026-04-28T18:27:19.7518789+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION TESTINGPLATFORM_DEFAULT_HANG_TIMEOUT: ''
+2026-04-28T18:27:19.8318840+00:00 Microsoft.Testing.Platform.Hosts.TestHostBuilder INFORMATION Setting RegisterEnvironmentVariablesConfigurationSource: 'True'
+2026-04-28T18:27:19.8607797+00:00 Microsoft.Testing.Platform.Hosts.TestHostBuilder INFORMATION Setting PlatformExitProcessOnUnhandledException: 'False', config file: False environment variable: 
+2026-04-28T18:27:20.5339999+00:00 Microsoft.Testing.Platform.Requests.TestHostTestFrameworkInvoker INFORMATION Test framework UID: '30ea7c6e-dd24-4152-a360-1387158cd41d' Version: '3.2.2' DisplayName: 'xUnit.net v3 Microsoft.Testing.Platform test framework' Description: 'xUnit.net v3 Microsoft.Testing.Platform test framework'
+2026-04-28T18:27:20.6024964+00:00 xUnit.net INFORMATION xUnit.net v3 In-Process Runner v3.2.2+728c1dce01 (64-bit .NET 10.0.6)
+2026-04-28T18:27:20.7413119+00:00 xUnit.net INFORMATION   Discovering: CustomerWebApiTests
+2026-04-28T18:27:20.8746485+00:00 xUnit.net INFORMATION   Discovered:  CustomerWebApiTests
+2026-04-28T18:27:20.9071134+00:00 xUnit.net INFORMATION   Starting:    CustomerWebApiTests

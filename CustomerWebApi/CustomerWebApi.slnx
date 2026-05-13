@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../CustomerWebApiTests/CustomerWebApiTests.csproj" />
+  <Project Path="CustomerWebApi.csproj" />
+</Solution>

@@ -1,0 +1,34 @@
+2026-04-30T09:36:36.9873824+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Version: 1.9.1+cb5afc3bb9bb01ebd75b57f89e8358b914ee2a49
+2026-04-30T09:36:36.9993170+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Logging mode: asynchronous
+2026-04-30T09:36:37.0001406+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Logging level: Information
+2026-04-30T09:36:37.0001463+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION CreateBuilderAsync entry time: 09:36:36.967
+2026-04-30T09:36:37.0002111+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION PID: 19000
+2026-04-30T09:36:37.0002358+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Runtime information: win-x64 - .NET 10.0.7
+2026-04-30T09:36:37.0002507+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Runtime location: C:\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.7\System.Private.CoreLib.dll
+2026-04-30T09:36:37.0002576+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION IsDynamicCodeSupported: True
+2026-04-30T09:36:37.0003270+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Test module: C:\repos\CustomerWebApiTests\bin\Debug\net10.0\CustomerWebApiTests.dll
+2026-04-30T09:36:37.0004753+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Command line arguments: '--server --diagnostic --diagnostic-verbosity Information --diagnostic-output-directory C:\repos\CustomerWebApiTests\bin\Debug\net10.0\Log --results-directory C:\repos\CustomerWebApi\TestResults --client-port 49196'
+2026-04-30T09:36:37.0011668+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION TESTINGPLATFORM_DEFAULT_HANG_TIMEOUT: ''
+2026-04-30T09:36:37.0198948+00:00 Microsoft.Testing.Platform.Hosts.TestHostBuilder INFORMATION Setting RegisterEnvironmentVariablesConfigurationSource: 'True'
+2026-04-30T09:36:37.0328838+00:00 Microsoft.Testing.Platform.Hosts.TestHostBuilder INFORMATION Setting PlatformExitProcessOnUnhandledException: 'False', config file: False environment variable: 
+2026-04-30T09:36:37.2560625+00:00 Microsoft.Testing.Platform.Requests.TestHostTestFrameworkInvoker INFORMATION Test framework UID: '30ea7c6e-dd24-4152-a360-1387158cd41d' Version: '3.2.2' DisplayName: 'xUnit.net v3 Microsoft.Testing.Platform test framework' Description: 'xUnit.net v3 Microsoft.Testing.Platform test framework'
+2026-04-30T09:36:37.2668030+00:00 xUnit.net INFORMATION xUnit.net v3 In-Process Runner v3.2.2+728c1dce01 (64-bit .NET 10.0.7)
+2026-04-30T09:36:37.3124801+00:00 xUnit.net INFORMATION   Discovering: CustomerWebApiTests
+2026-04-30T09:36:37.3527651+00:00 xUnit.net INFORMATION   Discovered:  CustomerWebApiTests
+2026-04-30T09:36:37.3744599+00:00 xUnit.net INFORMATION   Starting:    CustomerWebApiTests
+2026-04-30T09:36:38.4652702+00:00 xUnit.net ERROR     CustomerWebApi.Tests.CustomerControllerTests.Post_AddsCustomer_AndReturnsCreated [FAIL]
+2026-04-30T09:36:38.4657560+00:00 xUnit.net INFORMATION       Assert.IsType() Failure: Value is not the exact type
+2026-04-30T09:36:38.4657657+00:00 xUnit.net INFORMATION       Expected: typeof(Microsoft.AspNetCore.Mvc.CreatedAtActionResult)
+2026-04-30T09:36:38.4657671+00:00 xUnit.net INFORMATION       Actual:   typeof(Microsoft.AspNetCore.Mvc.ConflictObjectResult)
+2026-04-30T09:36:38.4661376+00:00 xUnit.net INFORMATION       Stack Trace:
+2026-04-30T09:36:38.4671293+00:00 xUnit.net INFORMATION         C:\repos\CustomerWebApiTests\ClientWebApiTests.cs(66,0): at CustomerWebApi.Tests.CustomerControllerTests.Post_AddsCustomer_AndReturnsCreated()
+2026-04-30T09:36:38.4671403+00:00 xUnit.net INFORMATION         --- End of stack trace from previous location ---
+2026-04-30T09:36:38.4812469+00:00 xUnit.net ERROR     CustomerWebApi.Tests.CustomerControllerTests.Get_ReturnsEmptyList_WhenNoCustomersExist [FAIL]
+2026-04-30T09:36:38.4812785+00:00 xUnit.net INFORMATION       Assert.Empty() Failure: Collection was not empty
+2026-04-30T09:36:38.4812806+00:00 xUnit.net INFORMATION       Collection: [Customer { CreatedAt = 2026-04-30T09:36:38.4039514+00:00, Forename = "John", Id = 1, Surname = "Smith", Title = "Mr" }, Customer { CreatedAt = 2026-04-30T09:36:38.4645655+00:00, Forename = "Jane", Id = 10, Surname = "Doe", Title = "Ms" }, Customer { CreatedAt = 2026-04-30T09:36:38.4696119+00:00, Forename = "Alan", Id = 5, Surname = "Turing", Title = "Dr" }]
+2026-04-30T09:36:38.4813015+00:00 xUnit.net INFORMATION       Stack Trace:
+2026-04-30T09:36:38.4813186+00:00 xUnit.net INFORMATION         C:\repos\CustomerWebApiTests\ClientWebApiTests.cs(46,0): at CustomerWebApi.Tests.CustomerControllerTests.Get_ReturnsEmptyList_WhenNoCustomersExist()
+2026-04-30T09:36:38.4813206+00:00 xUnit.net INFORMATION         --- End of stack trace from previous location ---
+2026-04-30T09:36:38.4938069+00:00 xUnit.net INFORMATION   Finished:    CustomerWebApiTests (ID = 'dc8db23391f0e6c2789ee4b90375b94bcec1000396429aef422cf0366cfb93f1')
+2026-04-30T09:36:38.4997824+00:00 xUnit.net INFORMATION === TEST EXECUTION SUMMARY ===
+2026-04-30T09:36:38.5066443+00:00 xUnit.net INFORMATION    CustomerWebApiTests  Total: 9, Errors: 0, Failed: 2, Skipped: 0, Not Run: 0, Time: 1.122s

@@ -1,0 +1,75 @@
+2026-05-12T14:57:38.4054991+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Version: 1.9.1+cb5afc3bb9bb01ebd75b57f89e8358b914ee2a49
+2026-05-12T14:57:38.4177384+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Logging mode: asynchronous
+2026-05-12T14:57:38.4186040+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Logging level: Information
+2026-05-12T14:57:38.4186077+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION CreateBuilderAsync entry time: 14:57:38.385
+2026-05-12T14:57:38.4186941+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION PID: 20200
+2026-05-12T14:57:38.4187211+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Runtime information: win-x64 - .NET 10.0.7
+2026-05-12T14:57:38.4187920+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Runtime location: C:\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.7\System.Private.CoreLib.dll
+2026-05-12T14:57:38.4188031+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION IsDynamicCodeSupported: True
+2026-05-12T14:57:38.4188984+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Test module: C:\repos\CustomerWebApiTests\bin\Debug\net10.0\CustomerWebApiTests.dll
+2026-05-12T14:57:38.4190649+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Command line arguments: '--server --diagnostic --diagnostic-verbosity Information --diagnostic-output-directory C:\repos\CustomerWebApiTests\bin\Debug\net10.0\Log --results-directory C:\repos\CustomerWebApi\TestResults --client-port 50753'
+2026-05-12T14:57:38.4197873+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION TESTINGPLATFORM_DEFAULT_HANG_TIMEOUT: ''
+2026-05-12T14:57:38.4399704+00:00 Microsoft.Testing.Platform.Hosts.TestHostBuilder INFORMATION Setting RegisterEnvironmentVariablesConfigurationSource: 'True'
+2026-05-12T14:57:38.4532726+00:00 Microsoft.Testing.Platform.Hosts.TestHostBuilder INFORMATION Setting PlatformExitProcessOnUnhandledException: 'False', config file: False environment variable: 
+2026-05-12T14:57:38.7094186+00:00 Microsoft.Testing.Platform.Requests.TestHostTestFrameworkInvoker INFORMATION Test framework UID: '30ea7c6e-dd24-4152-a360-1387158cd41d' Version: '3.2.2' DisplayName: 'xUnit.net v3 Microsoft.Testing.Platform test framework' Description: 'xUnit.net v3 Microsoft.Testing.Platform test framework'
+2026-05-12T14:57:38.7203376+00:00 xUnit.net INFORMATION xUnit.net v3 In-Process Runner v3.2.2+728c1dce01 (64-bit .NET 10.0.7)
+2026-05-12T14:57:38.7728543+00:00 xUnit.net INFORMATION   Discovering: CustomerWebApiTests
+2026-05-12T14:57:38.8160760+00:00 xUnit.net INFORMATION   Discovered:  CustomerWebApiTests
+2026-05-12T14:57:38.8386939+00:00 xUnit.net INFORMATION   Starting:    CustomerWebApiTests
+2026-05-12T14:57:39.9537503+00:00 xUnit.net ERROR     CustomerWebApi.Tests.CustomerControllerTests.Post_ReturnsConflict_WhenDuplicateId [FAIL]
+2026-05-12T14:57:39.9543451+00:00 xUnit.net INFORMATION       System.NullReferenceException : Object reference not set to an instance of an object.
+2026-05-12T14:57:39.9547465+00:00 xUnit.net INFORMATION       Stack Trace:
+2026-05-12T14:57:39.9555870+00:00 xUnit.net INFORMATION         C:\repos\CustomerWebApiTests\ClientWebApiTests.cs(28,0): at CustomerWebApi.Tests.CustomerControllerTests.CreateController()
+2026-05-12T14:57:39.9556033+00:00 xUnit.net INFORMATION         C:\repos\CustomerWebApiTests\ClientWebApiTests.cs(90,0): at CustomerWebApi.Tests.CustomerControllerTests.Post_ReturnsConflict_WhenDuplicateId()
+2026-05-12T14:57:39.9556051+00:00 xUnit.net INFORMATION         --- End of stack trace from previous location ---
+2026-05-12T14:57:39.9615391+00:00 xUnit.net ERROR     CustomerWebApi.Tests.CustomerControllerTests.GetById_ReturnsNotFound_WhenMissing [FAIL]
+2026-05-12T14:57:39.9615696+00:00 xUnit.net INFORMATION       System.NullReferenceException : Object reference not set to an instance of an object.
+2026-05-12T14:57:39.9616051+00:00 xUnit.net INFORMATION       Stack Trace:
+2026-05-12T14:57:39.9616494+00:00 xUnit.net INFORMATION         C:\repos\CustomerWebApiTests\ClientWebApiTests.cs(28,0): at CustomerWebApi.Tests.CustomerControllerTests.CreateController()
+2026-05-12T14:57:39.9616673+00:00 xUnit.net INFORMATION         C:\repos\CustomerWebApiTests\ClientWebApiTests.cs(138,0): at CustomerWebApi.Tests.CustomerControllerTests.GetById_ReturnsNotFound_WhenMissing()
+2026-05-12T14:57:39.9616699+00:00 xUnit.net INFORMATION         --- End of stack trace from previous location ---
+2026-05-12T14:57:39.9636354+00:00 xUnit.net ERROR     CustomerWebApi.Tests.CustomerControllerTests.Delete_ReturnsNotFound_WhenMissing [FAIL]
+2026-05-12T14:57:39.9636721+00:00 xUnit.net INFORMATION       System.NullReferenceException : Object reference not set to an instance of an object.
+2026-05-12T14:57:39.9637008+00:00 xUnit.net INFORMATION       Stack Trace:
+2026-05-12T14:57:39.9637170+00:00 xUnit.net INFORMATION         C:\repos\CustomerWebApiTests\ClientWebApiTests.cs(28,0): at CustomerWebApi.Tests.CustomerControllerTests.CreateController()
+2026-05-12T14:57:39.9637241+00:00 xUnit.net INFORMATION         C:\repos\CustomerWebApiTests\ClientWebApiTests.cs(226,0): at CustomerWebApi.Tests.CustomerControllerTests.Delete_ReturnsNotFound_WhenMissing()
+2026-05-12T14:57:39.9637255+00:00 xUnit.net INFORMATION         --- End of stack trace from previous location ---
+2026-05-12T14:57:39.9653687+00:00 xUnit.net ERROR     CustomerWebApi.Tests.CustomerControllerTests.Post_AddsCustomer_AndReturnsCreated [FAIL]
+2026-05-12T14:57:39.9653861+00:00 xUnit.net INFORMATION       System.NullReferenceException : Object reference not set to an instance of an object.
+2026-05-12T14:57:39.9654104+00:00 xUnit.net INFORMATION       Stack Trace:
+2026-05-12T14:57:39.9654311+00:00 xUnit.net INFORMATION         C:\repos\CustomerWebApiTests\ClientWebApiTests.cs(28,0): at CustomerWebApi.Tests.CustomerControllerTests.CreateController()
+2026-05-12T14:57:39.9654502+00:00 xUnit.net INFORMATION         C:\repos\CustomerWebApiTests\ClientWebApiTests.cs(64,0): at CustomerWebApi.Tests.CustomerControllerTests.Post_AddsCustomer_AndReturnsCreated()
+2026-05-12T14:57:39.9654663+00:00 xUnit.net INFORMATION         --- End of stack trace from previous location ---
+2026-05-12T14:57:39.9674360+00:00 xUnit.net ERROR     CustomerWebApi.Tests.CustomerControllerTests.GetById_ReturnsCustomer_WhenExists [FAIL]
+2026-05-12T14:57:39.9674710+00:00 xUnit.net INFORMATION       System.NullReferenceException : Object reference not set to an instance of an object.
+2026-05-12T14:57:39.9674810+00:00 xUnit.net INFORMATION       Stack Trace:
+2026-05-12T14:57:39.9674960+00:00 xUnit.net INFORMATION         C:\repos\CustomerWebApiTests\ClientWebApiTests.cs(28,0): at CustomerWebApi.Tests.CustomerControllerTests.CreateController()
+2026-05-12T14:57:39.9675096+00:00 xUnit.net INFORMATION         C:\repos\CustomerWebApiTests\ClientWebApiTests.cs(113,0): at CustomerWebApi.Tests.CustomerControllerTests.GetById_ReturnsCustomer_WhenExists()
+2026-05-12T14:57:39.9675193+00:00 xUnit.net INFORMATION         --- End of stack trace from previous location ---
+2026-05-12T14:57:39.9692909+00:00 xUnit.net ERROR     CustomerWebApi.Tests.CustomerControllerTests.Put_UpdatesCustomer_WhenExists [FAIL]
+2026-05-12T14:57:39.9693207+00:00 xUnit.net INFORMATION       System.NullReferenceException : Object reference not set to an instance of an object.
+2026-05-12T14:57:39.9693270+00:00 xUnit.net INFORMATION       Stack Trace:
+2026-05-12T14:57:39.9693442+00:00 xUnit.net INFORMATION         C:\repos\CustomerWebApiTests\ClientWebApiTests.cs(28,0): at CustomerWebApi.Tests.CustomerControllerTests.CreateController()
+2026-05-12T14:57:39.9693513+00:00 xUnit.net INFORMATION         C:\repos\CustomerWebApiTests\ClientWebApiTests.cs(150,0): at CustomerWebApi.Tests.CustomerControllerTests.Put_UpdatesCustomer_WhenExists()
+2026-05-12T14:57:39.9693535+00:00 xUnit.net INFORMATION         --- End of stack trace from previous location ---
+2026-05-12T14:57:39.9709435+00:00 xUnit.net ERROR     CustomerWebApi.Tests.CustomerControllerTests.Put_ReturnsNotFound_WhenMissing [FAIL]
+2026-05-12T14:57:39.9709747+00:00 xUnit.net INFORMATION       System.NullReferenceException : Object reference not set to an instance of an object.
+2026-05-12T14:57:39.9709820+00:00 xUnit.net INFORMATION       Stack Trace:
+2026-05-12T14:57:39.9710085+00:00 xUnit.net INFORMATION         C:\repos\CustomerWebApiTests\ClientWebApiTests.cs(28,0): at CustomerWebApi.Tests.CustomerControllerTests.CreateController()
+2026-05-12T14:57:39.9710175+00:00 xUnit.net INFORMATION         C:\repos\CustomerWebApiTests\ClientWebApiTests.cs(183,0): at CustomerWebApi.Tests.CustomerControllerTests.Put_ReturnsNotFound_WhenMissing()
+2026-05-12T14:57:39.9710193+00:00 xUnit.net INFORMATION         --- End of stack trace from previous location ---
+2026-05-12T14:57:39.9740275+00:00 xUnit.net ERROR     CustomerWebApi.Tests.CustomerControllerTests.Delete_RemovesCustomer_WhenExists [FAIL]
+2026-05-12T14:57:39.9740703+00:00 xUnit.net INFORMATION       System.NullReferenceException : Object reference not set to an instance of an object.
+2026-05-12T14:57:39.9741036+00:00 xUnit.net INFORMATION       Stack Trace:
+2026-05-12T14:57:39.9741348+00:00 xUnit.net INFORMATION         C:\repos\CustomerWebApiTests\ClientWebApiTests.cs(28,0): at CustomerWebApi.Tests.CustomerControllerTests.CreateController()
+2026-05-12T14:57:39.9741464+00:00 xUnit.net INFORMATION         C:\repos\CustomerWebApiTests\ClientWebApiTests.cs(204,0): at CustomerWebApi.Tests.CustomerControllerTests.Delete_RemovesCustomer_WhenExists()
+2026-05-12T14:57:39.9741488+00:00 xUnit.net INFORMATION         --- End of stack trace from previous location ---
+2026-05-12T14:57:39.9768919+00:00 xUnit.net ERROR     CustomerWebApi.Tests.CustomerControllerTests.Get_ReturnsEmptyList_WhenNoCustomersExist [FAIL]
+2026-05-12T14:57:39.9769129+00:00 xUnit.net INFORMATION       System.NullReferenceException : Object reference not set to an instance of an object.
+2026-05-12T14:57:39.9769250+00:00 xUnit.net INFORMATION       Stack Trace:
+2026-05-12T14:57:39.9769487+00:00 xUnit.net INFORMATION         C:\repos\CustomerWebApiTests\ClientWebApiTests.cs(28,0): at CustomerWebApi.Tests.CustomerControllerTests.CreateController()
+2026-05-12T14:57:39.9769716+00:00 xUnit.net INFORMATION         C:\repos\CustomerWebApiTests\ClientWebApiTests.cs(48,0): at CustomerWebApi.Tests.CustomerControllerTests.Get_ReturnsEmptyList_WhenNoCustomersExist()
+2026-05-12T14:57:39.9769737+00:00 xUnit.net INFORMATION         --- End of stack trace from previous location ---
+2026-05-12T14:57:39.9928132+00:00 xUnit.net INFORMATION   Finished:    CustomerWebApiTests (ID = 'dc8db23391f0e6c2789ee4b90375b94bcec1000396429aef422cf0366cfb93f1')
+2026-05-12T14:57:40.0010955+00:00 xUnit.net INFORMATION === TEST EXECUTION SUMMARY ===
+2026-05-12T14:57:40.0081576+00:00 xUnit.net INFORMATION    CustomerWebApiTests  Total: 9, Errors: 0, Failed: 9, Skipped: 0, Not Run: 0, Time: 1.157s
